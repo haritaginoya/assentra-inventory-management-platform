@@ -1,0 +1,151 @@
+/* ---------- CONTAINER ---------- */
+.assign-delivery-container {
+    display: flex;
+    flex-direction: column;
+    background: #f4f6fb;
+    padding: 10px;
+    animation: fadeIn 0.3s ease-in-out;
+    min-height: 100%; /* allow natural scrolling */
+}
+
+/* ---------- TITLE ---------- */
+.assign-title {
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+}
+
+.assign-title h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #234C6A;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.assign-main {
+    display: flex;
+    flex-wrap: wrap; /* allow stacking on smaller screens */
+    gap: 20px;
+    padding: 15px;
+    flex: 1 1 auto; /* grow naturally */
+}
+
+/* ---------- FORM CARD ---------- */
+.assign-form {
+    flex: 1 1 300px; /* responsive width */
+    min-width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-left: 6px solid #234C6A;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow: visible; /* allow page scrolling on mobile */
+}
+
+/* ---------- INPUT, SELECT, TEXTAREA ---------- */
+.input {
+    padding: 10px;
+    border: 2px solid #456882;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.25s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.assign-form label {
+    font-weight: bold;
+    color: #234C6A;
+}
+
+.assign-form label span {
+    color: red;
+}
+
+.assign-form textarea {
+    height: 70px;
+    resize: none;
+}
+
+/* ---------- BUTTON ---------- */
+.assign-btn {
+    background: #234C6A;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.assign-btn:hover {
+    background: #1b3650;
+}
+
+/* ---------- SUMMARY CARD ---------- */
+.assign-summary {
+    flex: 1 1 300px; /* responsive width */
+    min-width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: visible; /* natural page scrolling */
+}
+
+.assign-summary h3 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.summary-placeholder {
+    color: gray;
+    margin-top: 20px;
+}
+
+.summary-card {
+    background: #f9fbfe;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #dce3f0;
+}
+
+.summary-card p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    .assign-main {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .assign-form,
+    .assign-summary {
+        width: 100%;
+        min-width: 100%;
+        overflow: visible; /* allow natural scrolling */
+    }
+}
+
+/* ---------- FADE-IN ANIMATION ---------- */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}

@@ -1,0 +1,151 @@
+/* ---------- PAGE CONTAINER ---------- */
+.sale-container {
+  width: 95%;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+  border-left: 8px solid #234C6A;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Scrollable page */
+.scrollable {
+  max-height: 90vh;
+  overflow-y: auto;
+  padding-bottom: 30px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: #1B3C53;
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* ---------- FORM GROUP ---------- */
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #234C6A;
+  margin-bottom: 6px;
+}
+
+/* Input, select */
+.input {
+  padding: 12px;
+  border: 2px solid #456882;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.25s ease;
+}
+
+.input:focus {
+  border-color: #234C6A;
+  box-shadow: 0px 0px 6px rgba(35, 76, 106, 0.4);
+}
+
+/* ---------- ITEM CARDS ---------- */
+.item-card {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 20px;
+  background: #f2f5f7;
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-remove {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-remove:hover {
+  background: #da190b;
+}
+
+.btn-add {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.btn-add:hover {
+  background: #45a049;
+}
+
+/* ---------- SUBMIT BUTTON ---------- */
+.btn-submit {
+  width: 100%;
+  padding: 13px;
+  background: #234C6A;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.btn-submit:hover {
+  background: #1B3C53;
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+}
+
+/* Section title */
+.section-title {
+  margin: 15px 0 8px 0;
+  font-weight: 600;
+  color: #1B3C53;
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+@media (max-width: 480px) {
+  .sale-container {
+    width: 95%;
+    padding: 18px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .input, .btn-submit, .btn-add, .btn-remove {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .item-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/* ---------- FADE-IN ANIMATION ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0px); }
+}

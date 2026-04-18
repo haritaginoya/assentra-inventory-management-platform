@@ -1,0 +1,172 @@
+/* 🌟 PAGE LAYOUT */
+.create-bill-page {
+  padding: 24px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #eef3f8, #dce4ec);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* 🌟 BILL CARD (Main Box) */
+.bill-card {
+  width: 900px;
+  max-width: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.10);
+  border: 1px solid #e8ebef;
+  margin-bottom: 20px;
+}
+
+/* 🌟 HEADER */
+.bill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #edf1f5;
+}
+
+.bill-header h2 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1f2d3d;
+}
+
+.bill-header p {
+  color: #334155;
+  font-weight: 600;
+}
+
+/* 🌟 CUSTOMER SECTION */
+.bill-customer {
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 18px;
+}
+
+.bill-customer h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.bill-customer p {
+  margin: 4px 0;
+  font-size: 15px;
+  color: #475569;
+}
+
+/* 🌟 ITEMS TABLE */
+.bill-items {
+  overflow-x: auto;
+}
+
+.bill-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.bill-table thead {
+  background: #f1f5f9;
+}
+
+.bill-table th {
+  padding: 10px 12px;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  background: #f1f5f9;
+  color: #1e293b;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.bill-table td {
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.bill-table tr:hover td {
+  background: #f8fafc;
+}
+
+/* 🌟 SUMMARY */
+.bill-summary {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: right;
+}
+
+.bill-summary div {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.bill-total {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* 🌟 BUTTONS */
+.bill-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.btn.back {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.btn.back:hover {
+  background: #cbd5e1;
+}
+
+.btn.print {
+  background: #1e40af;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.4);
+}
+
+.btn.print:hover {
+  background: #1e3a8a;
+}
+
+/* 🌟 PRINT STYLES */
+@media print {
+  body * { visibility: hidden; }
+  .bill-card, .bill-card * { visibility: visible; }
+  .bill-card {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none;
+    border-radius: 0;
+  }
+  .bill-actions { display: none; }
+}

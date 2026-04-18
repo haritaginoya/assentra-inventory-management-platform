@@ -1,0 +1,85 @@
+/* Full Page Center Alignment */
+.login-container {
+  position: fixed;        /* FIX FOR SCROLL */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;           /* exact viewport height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f4f4;
+  overflow: hidden;       /* remove scroll completely */
+}
+
+/* Card */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  box-sizing: border-box;  /* avoid extra height */
+}
+
+/* Title */
+.title {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+/* Subtitle */
+.subtitle {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* Labels */
+.label {
+  display: block;
+  text-align: left;
+  margin-bottom: 6px;
+  color: #234C6A;
+  font-weight: 500;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #234C6A;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #234C6A;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.login-btn:hover {
+  background: #234C6A;
+}
+
+/* Footer text */
+.footer-text {
+  margin-top: 18px;
+  color: #777;
+  font-size: 14px;
+}

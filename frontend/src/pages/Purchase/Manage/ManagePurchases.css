@@ -1,0 +1,155 @@
+/* ---------- SCROLLABLE WRAPPER ---------- */
+.scrollable {
+  max-height: 100vh;
+  /* full viewport height */
+  overflow-y: auto;
+  /* vertical scroll */
+  padding: 20px 0;
+  background: #f5f5f5;
+  /* optional light background */
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+.purchase-container {
+  width: 95%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  border-left: 8px solid #234C6A;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* ---------- TITLE ---------- */
+.purchase-container h2 {
+  text-align: center;
+  font-size: 26px;
+  color: #1B3C53;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.line {
+  width: 120px;
+  height: 4px;
+  background: #1B3C53;
+  margin: 0 auto 20px auto;
+  border-radius: 4px;
+}
+
+/* ---------- FORM GROUP ---------- */
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #234C6A;
+  margin-bottom: 6px;
+}
+
+/* Input, select */
+.input {
+  padding: 12px;
+  border: 2px solid #456882;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.25s ease;
+}
+
+.input[readonly] {
+  border: none;
+  background: transparent;
+  padding: 4px 0;
+  color: #333;
+  pointer-events: none;
+  /* fully non-editable */
+}
+
+.warning-msg {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeeba;
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.input:focus {
+  border-color: #234C6A;
+  box-shadow: 0 0 6px rgba(35, 76, 106, 0.4);
+}
+
+/* ---------- PRODUCT PREVIEW ---------- */
+.product-preview {
+  background: #D2C1B6;
+  padding: 12px;
+  border-radius: 10px;
+  border-left: 5px solid #1B3C53;
+  margin-bottom: 20px;
+}
+
+/* ---------- SUBMIT BUTTON ---------- */
+.btn-submit {
+  width: 100%;
+  padding: 13px;
+  background: #234C6A;
+  color: #fff;
+  border-radius: 12px;
+  border: none;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-submit:hover {
+  background: #1B3C53;
+  transform: translateY(-2px);
+}
+
+/* ---------- CHECKBOX LABEL SIDE-BY-SIDE ---------- */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: #234C6A;
+  margin-bottom: 18px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 480px) {
+  .purchase-container {
+    padding: 18px;
+  }
+
+  .purchase-container h2 {
+    font-size: 22px;
+  }
+
+  .input,
+  .btn-submit {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+/* FADE-IN ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}

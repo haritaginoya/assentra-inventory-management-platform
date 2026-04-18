@@ -1,0 +1,126 @@
+/* ---------- PAGE CONTAINER ---------- */
+.user-wrapper {
+  width: 95%;
+  max-width: 900px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.scrollable {
+  max-height: 90vh;
+  overflow-y: auto;
+  padding-bottom: 30px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: #1B3C53;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* USER CARD - NEW DESIGN */
+.user-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 12px 25px rgba(0,0,0,0.15);
+}
+
+/* CARD HEADER */
+.card-header {
+  background: linear-gradient(90deg, #234C6A, #1B3C53);
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* USER INFO */
+.user-info {
+  padding: 15px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.user-info p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.user-info select {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+/* ACTION BUTTONS */
+.user-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 12px 20px;
+  border-top: 1px solid #eee;
+  background-color: #f9f9f9;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s ease;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background-color: #e7f1ff;
+  color: #1e63e9;
+}
+
+.edit-btn:hover {
+  background-color: #e7f1ff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .user-card {
+    flex-direction: column;
+  }
+
+  .user-actions {
+    justify-content: space-between;
+  }
+}
+
+/* ---------- FADE-IN ANIMATION ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0px); }
+}

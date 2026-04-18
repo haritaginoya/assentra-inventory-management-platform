@@ -1,0 +1,315 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* NAVBAR wrapper */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding-right: 30px;
+  right: 0;
+  height: 64px;
+  background: linear-gradient(90deg,#102A43,#203d59);
+  z-index: 3000;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+  display: flex;
+  align-items: center;
+}
+
+/* inner container (centers content) */
+.nav-inner {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+/* logo */
+.logo {
+  color: white;
+  font-weight: 700;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* mobile toggle (hidden on desktop) */
+.mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* nav links container */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+/* each nav item */
+.nav-item {
+  position: relative;
+}
+
+/* button link */
+.nav-link {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 15px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+/* small caret style for items with submenu (optional) */
+.nav-link.has-sub::after {
+  content: " ▾";
+  margin-left: 6px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* dropdown menu (hidden by default) */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 180px;
+  background: #203d59;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+  padding: 6px 0;
+  z-index: 3500;
+}
+
+/* show menu when active (JS adds class) */
+.dropdown-menu.active {
+  display: block;
+}
+
+/* dropdown items */
+.dropdown-menu li {
+  padding: 8px 14px;
+}
+
+.dropdown-menu li:hover {
+  background: rgba(255,255,255,0.04);
+}
+
+.dropdown-menu button {
+  width: 100%;
+  background: none;
+  border: none;
+  color: white;
+  text-align: left;
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+/* responsive: mobile layout */
+@media (max-width: 900px) {
+
+  .mobile-toggle { display: block; }
+
+  .nav-links {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    background: #102A43;
+    padding: 12px;
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+  }
+
+  .nav-links.open { display: flex; }
+
+  .nav-item { width: 100%; }
+
+  .dropdown-menu {
+    position: relative;
+    top: 0;
+    left: 0;
+    box-shadow: none;
+    width: 100%;
+    display: none; /* will be toggled by .active */
+    padding-left: 8px;
+  }
+
+  /* when open on mobile make it block */
+  .dropdown-menu.active { display: block; }
+
+  /* Make avatar inside mobile menu aligned */
+  .user-avatar {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    padding: 6px 0;
+  }
+
+  .user-icon-btn {
+    margin-left: 5px;
+  }
+
+  /* Dropdown FIX for mobile */
+  .user-dropdown {
+    position: relative !important; /* position inside menu */
+    top: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    transform: translateY(0) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    margin-top: 8px;
+    border-radius: 10px;
+    box-shadow: none;
+    background: #fff;
+    padding: 12px;
+  }
+
+  /* Ensure it shows only when active */
+  .user-dropdown:not(.active) {
+    display: none;
+  }
+
+  .user-dropdown.active {
+    display: block;
+  }
+
+  /* Increase touch areas */
+  .user-dropdown .dropdown-item {
+    padding: 12px;
+    font-size: 1rem;
+  }
+
+}
+/* USER AVATAR */
+.user-avatar {
+  position: relative;
+}
+
+.user-avatar .nav-link {
+  border-radius: 50%;
+  background: #1b3c53;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  font-size: 18px;
+}
+
+/* dropdown inside avatar */
+.user-avatar .dropdown-menu {
+  top: 46px; /* below avatar */
+  right: 0;
+  left: auto;
+  min-width: 120px;
+  background: #203d59;
+  border-radius: 8px;
+  padding: 6px 0;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+  z-index: 4000;
+}
+
+.user-avatar .dropdown-menu li {
+  padding: 8px 14px;
+}
+
+.user-avatar .dropdown-menu li:hover {
+  background: rgba(255,255,255,0.04);
+}
+
+.user-avatar .dropdown-menu button {
+  width: 100%;
+  background: none;
+  border: none;
+  color: white;
+  text-align: left;
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+/* USER DROPDOWN */
+.user-avatar {
+  position: relative;
+}
+
+.user-icon-btn {
+  font-size: 1.3rem;
+  color: #ffffff;
+  background: none;
+}
+
+.user-dropdown {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  width: 220px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: 0.2s ease;
+  z-index: 200;
+}
+
+.user-dropdown.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.user-info {
+  border-bottom: 1px solid #ececec;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.user-info h4 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #234C6A;
+}
+
+.user-info p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* Dropdown options */
+.user-dropdown .dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 8px;
+  cursor: pointer;
+  border-radius: 8px;
+  color: #234C6A;
+  font-weight: 500;
+}
+
+.user-dropdown .dropdown-item:hover {
+  background: #f5f7fa;
+}
+
+.user-dropdown .logout {
+  color: #d32f2f;
+}
+
+.user-dropdown .logout:hover {
+  background: #fde8e8;
+}

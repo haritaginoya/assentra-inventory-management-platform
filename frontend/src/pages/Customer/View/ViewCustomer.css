@@ -1,0 +1,168 @@
+.customer-wrapper {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-color: #f4f7f8;
+  width: 100%;
+  box-sizing: border-box;
+    animation: fadeIn 0.3s ease-in-out;
+
+}
+
+/* HEADER 10% */
+.header {
+  flex: 0 0 10%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 20px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  background-color: #ffffff;
+  color: #234C6A;
+  border-radius: 0;
+}
+
+/* SCROLLABLE LIST 90% */
+.customer-list {
+  flex: 1 1 90%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  padding: 15px 20px;
+  box-sizing: border-box;
+}
+
+/* CARD */
+.customer-card {
+  width: 100%;
+  background: linear-gradient(135deg, #ffffff, #f0f4f8);
+  border-left: 6px solid #234C6A; /* accent line */
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  padding: 20px 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.customer-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* CARD HEADER: Name + Status + Buttons */
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.name-status {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.name-status span {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.status-chip {
+  padding: 4px 10px;
+  background-color: #4caf50;
+  color: white;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.status-chip.inactive {
+  background-color: #f44336;
+}
+
+/* BUTTONS */
+.card-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.card-buttons button {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.edit-btn {
+  background-color: #4caf50;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #45a049;
+}
+
+.delete-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #da190b;
+}
+
+/* DETAILS SECTION: chips */
+.details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #e0e7ff;
+  color: #1f2937;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .card-top {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .card-buttons {
+    margin-top: 10px;
+  }
+}
+
+/* ---------- FADE-IN ANIMATION ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0px); }
+}
+
+.sale-btn {
+  background-color: #234C6A;
+  color: white;
+}
+
+.sale-btn:hover {
+  background-color: #1b3c53;
+}

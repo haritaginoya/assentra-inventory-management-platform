@@ -1,0 +1,110 @@
+/* ---------- SCROLLABLE WRAPPER ---------- */
+.scrollable {
+  max-height: 100vh;       /* full viewport height */
+  overflow-y: auto;        /* vertical scroll */
+  padding: 20px 0;
+  background-color: #f4f7f8;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+.customer-container {
+  width: 95%;
+  max-width: 700px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;               /* general rounded corners */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  animation: fadeIn 0.3s ease-in-out;
+  border-left: 6px solid #234C6A;   /* LEFT border added */
+}
+
+/* ---------- TITLE ---------- */
+.customer-container h2 {
+  text-align: center;
+  font-size: 26px;
+  color: #1a1a1a;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ---------- FORM GROUP ---------- */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+
+.form-group label span{
+  color: red;
+}
+
+/* ---------- INPUTS ---------- */
+.input {
+  padding: 12px 15px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: 0.25s ease;
+}
+
+.input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.4);
+}
+
+.textarea {
+  resize: none;
+}
+
+/* ---------- SUBMIT BUTTON ---------- */
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background: #4a90e2;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.btn-submit:hover {
+  background: #357ab8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(53, 122, 184, 0.25);
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+@media (max-width: 480px) {
+  .customer-container {
+    padding: 18px;
+  }
+
+  .input,
+  .btn-submit {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .customer-container h2 {
+    font-size: 22px;
+  }
+}
+
+/* ---------- FADE-IN ANIMATION ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0px); }
+}

@@ -1,0 +1,60 @@
+.category-wrapper {
+  width: 100%;
+  max-height: calc(100vh - 200px);
+}
+
+.category-card {
+  width: 100%;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+.form-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #234C6A;
+  margin-bottom: 18px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-label {
+  color: #334E68;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #F0F4F8;
+  border: 1px solid transparent;
+  transition: 0.2s;
+}
+
+.form-input:focus {
+  border: 1px solid #234C6A;
+  background: white;
+  box-shadow: 0px 0px 5px rgba(0,119,204,0.3);
+}
+
+.submit-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  background: #234C6A;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-btn:hover {
+  background: #234C6A;
+}
